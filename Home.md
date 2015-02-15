@@ -1,19 +1,19 @@
 # Instructions for Contributors
 
 1. Make yourself a GitHub account if you don't already have one. It's free. [Register here](https://github.com/join). Make sure you use a secure password. 
-1. Make a working copy of the project, which is on [my GitHub repository](https://github.com/JonathanReeve/sanger). To do this, click the "fork" button at the top of the page. 
+1. Make a working copy of the project, which is on [my GitHub repository](https://github.com/JonathanReeve/sanger). To do this, click the "fork" button at the top of the page. ![Fork](wiki/images/github-fork.jpg)
 1. Download [GitHub for Windows](https://windows.github.com/). (Or [GitHub for MacOS](https://mac.github.com/).)
 1. Install the app and log in to your GitHub account. 
-1. Click `+`, and then select "clone." Select the "sanger" repository. Select the location you want to clone it to. (It doesn't really matter where.) Now you have a copy of the whole MSPP website, including all the documents, on your computer's hard drive. 
-1. Click the "settings" icon on the top right, and click "Open In Explorer." Here you can see all the MSPP files. 
-1. Make a *single* change to these files. For example, I'll open the README file in a text editor, and change the heading "New Features" to "New Features in Version 2.0." But you can make any changes you want. 
-1. Once you have made a change, switch back to the GitHub app, and you'll see that now there is a section that says "Uncommitted changes." Click on the "show" button next to it. 
-1. Describe you change in the first box that says "Summary." I'll enter "Specify version number for changelog," since that's the edit I made to the README file. If you removed parentheses from a document type, your summary would be "Remove parentheses from document type declaration." **If your change is a fix for an issue on GitHub, reference that issue by writing something like `fixes #22` if it fixes issue #22. This will automatically close that issue on GitHub when the commit is merged.**
+1. Click `+`, and then select "clone." Select the "sanger" repository. Select the location you want to clone it to. (It doesn't really matter where.) Now you have a copy of the whole MSPP website, including all the documents, on your computer's hard drive. ![Clone](wiki/images/clone.jpg)
+1. Click the "settings" icon on the top right, and click "Open In Explorer." Here you can see all the MSPP files. ![Explorer](wiki/images/open-in-explorer.jpg)
+1. Make a *single* change to these files. For example, I'll open the README file in a text editor, and change the heading "New Features" to "New Features in Version 2.0."  
+1. Once you have made a change, switch back to the GitHub app, and you'll see that now there is a section that says "Uncommitted changes." Click on the "show" button next to it. ![Commit](wiki/images/commit.jpg)
+1. Describe you change in the first box that says "Summary." I'll enter "Specify version number for changelog," since that's the edit I made to the README file. If you removed parentheses from a document type, your summary would be "Remove parentheses from document type declaration." **If your change is a fix for an issue on GitHub, reference that issue by writing something like `fixes #22` if it fixes issue #22. This will automatically close that issue on GitHub when the commit is merged.** ![Commit Message](wiki/images/commit-message.jpg)
 1. Optionally, provide a fuller description of your change in the box below. If your change is a minor change, this might not be necessary, but if it's a bigger change, you might want to describe your reasons for the change, or detail a few different changes you made. For my readme update, I wrote "Here, I'm updating the README file so that it is clear that the "new features" were actually features for version 2.0."
-1. Click the "commit to develop" button. This will register the commit.
+1. Click the "commit to develop" button. This will register the commit. ![Fork](wiki/images/commit.jpg)
 1. Make more changes, and after each change, describe and commit your change. 
-1. Once you have a few commits, press the "sync" button in the top right. This will upload your changes to GitHub. 
-1. Once you're satisfied with the changes you've made, go to the GitHub website for your fork (it should be at `http://github.com/<your-GitHub-user-name-here>/sanger`, and click "Pull Requests," then "Create a new Pull Request." This will request a merge between your fork and the master repository. 
+1. Once you have a few commits, press the "sync" button in the top right. This will upload your changes to GitHub. ![Sync](wiki/images/sync.jpg)
+1. Once you're satisfied with the changes you've made, go to the GitHub website for your fork (it should be at `http://github.com/<your-GitHub-user-name-here>/sanger`, and click "Pull Requests," then "Create a new Pull Request." This will request a merge between your fork and the master repository. ![Pull Request](wiki/images/pr.png)
 
 #Instructions for Editors / Directors
 
