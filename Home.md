@@ -2,6 +2,9 @@
 
 1. Make yourself a GitHub account if you don't already have one. It's free. [Register here](https://github.com/join). Make sure you use a secure password. 
 1. Make a working copy of the project, which is on [my GitHub repository](https://github.com/JonathanReeve/sanger). To do this, click the "fork" button at the top of the page. 
+
+![Fork](images/github-fork.jpg)
+
 1. Download [GitHub for Windows](https://windows.github.com/). (Or [GitHub for MacOS](https://mac.github.com/).)
 1. Install the app and log in to your GitHub account. 
 1. Click `+`, and then select "clone." Select the "sanger" repository. Select the location you want to clone it to. (It doesn't really matter where.) Now you have a copy of the whole MSPP website, including all the documents, on your computer's hard drive. 
