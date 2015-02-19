@@ -17,6 +17,16 @@
 
 #Instructions for Editors / Directors
 
+##Making your Own Edits
+Since you're a core editor, you can skip the process of forking and pull requesting, since you already know you'll accept the requests. Instead, you can make edits directory to the main repository. 
+
+1. Submit pull requests for any changes you've made on your local copy or forks, so that the master repo is up to date. 
+1. Now that the master copy is the same as your forks, you can safely delete your forks. First, right-click on the repository name in the left pane of GitHub for Windows, and click "remove." This deletes your local copy on your computer's hard drive. Next, go to GitHub and find your fork of the project. Navigate to "Settings" and click "Delete this repository." 
+1. Now we can make a local copy of the master repository in GitHub for Windows. Click the `+` icon in the upper left, and you should see `sanger` listed among your repositories. (If you still have a fork, you should see it twice, once with a book icon, and again with a fork icon. Click the book icon to get the master repository.)
+1. Make any edits you want to your local copy of the master repository. 
+1. Follow steps 7-13 to commit and sync your copy with the master repository. 
+1. That's it! No pull requests or merges necessary, since the changes you make will directly affect the main repository at http://github.com/JonathanReeve/sanger. 
+
 ##Creating and Assigning Issues
 1. If you see issues in the text(s) or software that need fixing, create new GitHub issues for them at https://github.com/JonathanReeve/sanger/issues/new. 
 1. Label those issues as you see fit. If an issue is really important, attach the label "priority." 
